@@ -2,7 +2,7 @@
 
 In the seven years since publication, `respR` has received [**175
 citations**](https://openalex.org/works/W2914382202) and been downloaded
-from CRAN [**23,268
+from CRAN [**23,278
 times**](https://cran.r-project.org/web/packages/respR/index.html).
 
 It’s great to see the package being used to conduct quality,
