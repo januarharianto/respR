@@ -1,8 +1,8 @@
 # respR Citations
 
-In the seven years since publication, `respR` has received [**175
+In the seven years since publication, `respR` has received [**176
 citations**](https://openalex.org/works/W2914382202) and been downloaded
-from CRAN [**23,278
+from CRAN [**23,283
 times**](https://cran.r-project.org/web/packages/respR/index.html).
 
 It’s great to see the package being used to conduct quality,
@@ -924,6 +924,12 @@ University of Delaware\]. <https://doi.org/10.58088/DTH0-FE17>
 **2020**. *Vulnerability of the endangered Maugean Skate population to
 degraded environmental conditions in Macquarie Harbour*.
 <https://openalex.org/works/W3113489700>
+
+****Paula, JR****. **2020**. *Cleaning stations in a changing ocean :
+Bio-ecological responses of cleaning mutualisms to ocean warming and
+acidification* \[PhD thesis, Portuguese National Funding Agency for
+Science, Research; Technology (RCAAP Project by FCT)\].
+<https://openalex.org/works/W3172701311>
 
 ****Harvey, BP**, **Agostini, S**, **Kon, K**, **Wada, S**, &
 **Hall-Spencer, JM****. **2019**. Diatoms dominate and alter marine
