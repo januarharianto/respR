@@ -1,8 +1,8 @@
 # respR Citations
 
-In the seven years since publication, `respR` has received [**176
+In the seven years since publication, `respR` has received [**177
 citations**](https://openalex.org/works/W2914382202) and been downloaded
-from CRAN [**23,283
+from CRAN [**23,299
 times**](https://cran.r-project.org/web/packages/respR/index.html).
 
 It’s great to see the package being used to conduct quality,
@@ -176,6 +176,15 @@ anémone non-indigène et envahissante : les cas d’étude de l’anémone
 rouge Bunodactis octoradiata et de l’anémone plumeuse Metridium senile,
 dans le Détroit de Magellan au Chili*.
 <https://openalex.org/works/W7213572795>
+
+****Dunlop, KM**, **Gomes, AS**, **Laroche, O**, **Järnegren, J**,
+**Meier, S**, **Sævik, PN**, **Schuppe, BK**, **Reiss, H**, **Oskars,
+TR**, **Olsen, SA**, **Baussant, T**, **Kutti, T**, **Olsvik, PA**,
+**Pochon, X**, **Keeley, N**, **Ullgren, JE**, **Fuhrmann, MM**,
+**Blévin, P**, **Palerud, JH**, … **Husa, V****. **2026**. *Metoder for
+å vurdere følsomheten til forvaltningsrelevante bunnarter overfor
+akvakulturaktiviteter - VDWS Transition – et FHF prosjekt*.
+<https://openalex.org/works/W7239088338>
 
 ****Fischer, L****. **2026**. *Thermal physiology of Japanese stream
 salmonids: Prospects for coexistence in a warming world* \[PhD thesis,
