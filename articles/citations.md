@@ -2,7 +2,7 @@
 
 In the seven years since publication, `respR` has received [**177
 citations**](https://openalex.org/works/W2914382202) and been downloaded
-from CRAN [**23,323
+from CRAN [**23,349
 times**](https://cran.r-project.org/web/packages/respR/index.html).
 
 It’s great to see the package being used to conduct quality,
@@ -236,14 +236,6 @@ T**, & **Brennan, RS****. **2025**. Local adaptation and osmoregulatory
 mechanisms of the copepod *Acartia tonsa* under low salinity stress.
 *Molecular Ecology*, 35(1). <https://doi.org/10.1111/mec.70208>
 
-****Spindel, N**, **Munstermann, M**, **Karelitz, S**, **Ferraro, R**,
-**Pontier, O**, **Collicutt, B**, **Rolheiser, K**, **Gimenez, I**,
-**Cronmiller, E**, **Foss, M**, **Mahara, N**, **Swezey, D**,
-**Rogers-Bennett, L**, & **Okamoto, D****. **2025**. *Contemporary ocean
-acidification and marine heatwaves shape individual energetics and rates
-of herbivory in a dominant ecosystem engineer.*
-<https://doi.org/10.21203/rs.3.rs-8349339/v1>
-
 ****Easwaramoorthy, M**, **Thompson, WA**, **Fraz, S**, **Nederveen,
 JP**, **Hartenstein, P**, **Laframboise, L**, **Manzon, RG**, **Somers,
 CM**, & **Wilson, JY****. **2025**. Elevated temperature during rearing
@@ -251,26 +243,11 @@ diminishes swimming and disturbs the metabolism of yellow perch larvae.
 *Journal of Experimental Biology*, 228(20).
 <https://doi.org/10.1242/jeb.250164>
 
-****Gnanalingam, G**, **Kelly, ERM**, **Coyle, LJ**, **Smith, RO**, &
-**Allan, BJM****. **2025**. Spiny rock lobster (Jasus edwardsii)
-responses to marine heatwave conditions in southern New Zealand. *Marine
-Environmental Research*, 211, 107410.
-<https://doi.org/10.1016/j.marenvres.2025.107410>
-
 ****Good, AM**, **Epps, A**, **Coberly, M**, **Rodgers, KS**, **Prouty,
 NG**, **Storlazzi, CD**, & **Bahr, KD****. **2025**. Impact of warming
 and suspended terrigenous sediment on the Hawaiian reef coral Montipora
 capitata. *Coral Reefs*, 44(6), 2065–2081.
 <https://doi.org/10.1007/s00338-025-02752-4>
-
-****Grein, S**, **Elschner, T**, **Kardinal, R**, **Bruder, J**,
-**Strohmeyer, A**, **Gunasekaran, K**, **Witt, J**, **Hermannsdóttir,
-H**, **Behrens, J**, **U-Din, M**, **Yu, J**, **Heldmaier, G**,
-**Schreiber, R**, **Rozman, J**, **Heine, M**, **Scheja, L**,
-**Worthmann, A**, **Heeren, J**, **Wachten, D**, … **Klingenspor, M****.
-**2025**. Shiny-Calorie: a context-aware application for indirect
-calorimetry data analysis and visualization using R. *Bioinformatics
-Advances*, 6(1). <https://doi.org/10.1093/bioadv/vbaf270>
 
 ****Karapli‐Petritsopoulou, A**, **Heckelmann, JJ**, **Anderson, NJ**,
 **Franzenburg, S**, & **Frisch, D****. **2025**. Phenotypic divergence
@@ -331,12 +308,6 @@ mitochondria function in juvenile Paddlefish. *Transactions of the
 American Fisheries Society*, 154(4), 385–397.
 <https://doi.org/10.1093/tafafs/vnaf016>
 
-****Karapli‐Petritsopoulou, A**, **Heckelmann, JJ**, **Becker, D**,
-**Anderson, NJ**, & **Frisch, D****. **2025**. Altered phenotypic
-responses of asexual Arctic *Daphnia* after 10 years of rapid climate
-change. *Global Change Biology*, 31(3).
-<https://doi.org/10.1111/gcb.70119>
-
 ****Mallon, JE**, **Altieri, AH**, **Cyronak, T**, **Melendez-Declet,
 CV**, **Paul, VJ**, & **Johnson, MD****. **2025**. Sublethal changes to
 coral metabolism in response to deoxygenation. *Journal of Experimental
@@ -392,6 +363,20 @@ among individuals in Western mosquitofish (Gambusia affinis). *Journal
 of Comparative Physiology B*, 195(4), 445–455.
 <https://doi.org/10.1007/s00360-025-01628-x>
 
+****Gnanalingam, G**, **Kelly, ERM**, **Coyle, L**, **Smith, RO**, &
+**Allan, BJM****. **2025**. *Spiny rock lobster (Jasus edwardsii)
+responses to marine heatwave conditions in southern New Zealand*.
+<https://doi.org/10.1016/j.marenvres.2025.107410>
+
+****Grein, S**, **Elschner, T**, **Kardinal, R**, **Bruder, J**,
+**Strohmeyer, A**, **Gunasekaran, K**, **Witt, J**, **Hermannsdóttir,
+H**, **Behrens, J**, **U-Din, M**, **Yu, J**, **Heldmaier, G**,
+**Schreiber, R**, **Rozman, J**, **Heine, M**, **Scheja, L**,
+**Worthmann, A**, **Heeren, J**, **Wachten, D**, … **Klingenspor, M****.
+**2025**. *Shiny-Calorie: a context-aware application for indirect
+calorimetry data analysis and visualization using R*.
+<https://doi.org/10.1093/bioadv/vbaf270>
+
 ****Hunvik, G****. **2025**. *Impacts of new aquaculture antifouling
 agents tralopyril and zinc pyrithione on the deep-water coral Lophelia
 pertusa (Linnaeus, 1758)* \[PhD thesis, NVA (Nasjonalt vitenarkiv)\].
@@ -403,6 +388,11 @@ RD****. **2025**. Stress in the City: Disentangling multi-stressor
 effects on an urbanized coral in a changing ocean. *Marine Pollution
 Bulletin*, 216, 117918.
 <https://doi.org/10.1016/j.marpolbul.2025.117918>
+
+****Karapli‐Petritsopoulou, A**, **Heckelmann, JJ**, **Becker, D**,
+**Anderson, NJ**, & **Frisch, D****. **2025**. *Altered phenotypic
+responses of asexual Arctic Daphnia after 10 years of rapid climate
+change*. <https://doi.org/10.1111/gcb.70119>
 
 ****Levet, M****. **2025**. *Infection and its effects on the
 physiological and behavioural responses of two Teleostean fishes* \[PhD
@@ -425,6 +415,14 @@ effects on the physiological responses of adult female gopher rockfish
 (Sebastes carnatus) to ocean acidification and hypoxia* \[PhD thesis,
 San Jose State University Library\].
 <https://doi.org/10.31979/etd.y78n-s9fz>
+
+****Spindel, NB**, **Munstermann, MJ**, **Karelitz, SE**, **Ferraro,
+R**, **Pontier, O**, **Collicutt, B**, **Rolheiser, KC**, **Gimenez,
+I**, **Cronmiller, E**, **Foss, M**, **Mahara, N**, **Swezey, DS**,
+**Rogers‐Bennett, L**, & **Okamoto, DK****. **2025**. *Contemporary
+ocean acidification and marine heatwaves shape individual energetics and
+rates of herbivory in a dominant ecosystem engineer.*
+<https://doi.org/10.21203/rs.3.rs-8349339/v1>
 
 ****Vermandele, F**, **Roy, E**, **Sasaki, M**, **Winkler, G**, **Dam,
 HG**, **Calosi, P**, & **Madeira, D****. **2025**. You are on your own,
@@ -667,10 +665,9 @@ holobiont oxygen consumption and activate immune gene expression.
 <https://doi.org/10.1111/mec.17049>
 
 ****Duncan, MI**, **Micheli, F**, **Boag, TH**, **Marquez, JA**,
-**Deres, H**, **Deutsch, CA**, & **Sperling, EA****. **2023**. Oxygen
+**Deres, H**, **Deutsch, C**, & **Sperling, EA****. **2023**. *Oxygen
 availability and body mass modulate ectotherm responses to ocean
-warming. *Nature Communications*, 14(1).
-<https://doi.org/10.1038/s41467-023-39438-w>
+warming*. <https://doi.org/10.1038/s41467-023-39438-w>
 
 ****Moyano, JT****. **2023**. *Investigating escape tactics in newborn
 tropical reef sharks to understand essential habitat use: a behavioural,
@@ -708,11 +705,6 @@ is modulated by individual parasite density. *Proceedings of the Royal
 Society B: Biological Sciences*, 289(1989).
 <https://doi.org/10.1098/rspb.2022.1956>
 
-****Lucey, N**, **Aube, C**, **Herwig, A**, & **Collin, R****. **2022**.
-Compound extreme events induce rapid mortality in a tropical sea urchin.
-*The Biological Bulletin*, 243(2), 239–254.
-<https://doi.org/10.1086/722283>
-
 ****Guitard, JJ**, **Chrétien, E**, **De Bonville, J**, **Roche, DG**,
 **Boisclair, D**, & **Binning, SA****. **2022**. Increased parasite load
 is associated with reduced metabolic rates and escape responsiveness in
@@ -724,14 +716,6 @@ pumpkinseed sunfish. *Journal of Experimental Biology*, 225(15).
 F****. **2022**. Reduced physiological plasticity in a fish adapted to
 stable temperatures. *Proceedings of the National Academy of Sciences*,
 119(22). <https://doi.org/10.1073/pnas.2201919119>
-
-****Burford, BP**, **Wild, LA**, **Schwarz, R**, **Chenoweth, EM**,
-**Sreenivasan, A**, **Elahi, R**, **Carey, N**, **Hoving, H-JT**,
-**Straley, JM**, & **Denny, MW****. **2022**. Rapid range expansion of a
-marine ectotherm reveals the demographic and ecological consequences of
-short-term variability in seawater temperature and dissolved oxygen.
-*The American Naturalist*, 199(4), 523–550.
-<https://doi.org/10.1086/718575>
 
 ****Garner, N**, **Ross, PM**, **Falkenberg, LJ**, **Seymour, JR**,
 **Siboni, N**, & **Scanes, E****. **2022**. Can seagrass modify the
@@ -791,6 +775,10 @@ versatile, low-cost electrochemical system to study biofilm redox
 activity at the micron scale. *Applied and Environmental Microbiology*,
 88(14). <https://doi.org/10.1128/aem.00434-22>
 
+****Lucey, N**, **Aube, C**, **Herwig, A**, & **Collin, R****. **2022**.
+*Compound extreme events induce rapid mortality in a tropical sea
+urchin*. <https://doi.org/10.1086/722283>
+
 ****Paula, JR**, **Repolho, T**, **Grutter, AS**, & **Rosa, R****.
 **2022**. Access to cleaning services alters fish physiology under
 parasite infection and ocean acidification. *Frontiers in Physiology*,
@@ -811,13 +799,6 @@ depression in sea urchin barrens associated with food deprivation.
 analysis methods for the assessment of stress. *Emerging Science
 Journal*, 5(2), 233–244. <https://doi.org/10.28991/esj-2021-01267>
 
-****Pillet, M**, **Castaldo, G**, **Rodgers, EM**, **Poleksić, V**,
-**Rašković, B**, **Bervoets, L**, **Blust, R**, & **De Boeck, G****.
-**2021**. Physiological performance of common carp (Cyprinus carpio, L.,
-1758) exposed to a sublethal copper/zinc/cadmium mixture. *Comparative
-Biochemistry and Physiology Part C: Toxicology &Amp; Pharmacology*, 242,
-108954. <https://doi.org/10.1016/j.cbpc.2020.108954>
-
 ****Rodgers, EM**, **Opinion, AGR**, **Gomez Isaza, DF**, **Rašković,
 B**, **Poleksić, V**, & **De Boeck, G****. **2021**. Double whammy:
 Nitrate pollution heightens susceptibility to both hypoxia and heat in a
@@ -829,17 +810,23 @@ Thermal conditions during embryogenesis influence metabolic rates of
 juvenile brown trout*Salmo trutta*. *Ecosphere*, 12(2).
 <https://doi.org/10.1002/ecs2.3374>
 
-****Evensen, NR**, **Fine, M**, **Perna, G**, **Voolstra, CR**, &
-**Barshis, DJ****. **2021**. Remarkably high and consistent tolerance of
-a Red Sea coral to acute and chronic thermal stress exposures.
-*Limnology and Oceanography*, 66(5), 1718–1729.
-<https://doi.org/10.1002/lno.11715>
-
 ****Harianto, J**, **Aldridge, J**, **Torres Gabarda, SA**, **Grainger,
 RJ**, & **Byrne, M****. **2021**. Impacts of acclimation in warm-low pH
 conditions on the physiology of the sea urchin Heliocidaris
 erythrogramma and carryover effects for juvenile offspring. *Frontiers
 in Marine Science*, 7. <https://doi.org/10.3389/fmars.2020.588938>
+
+****Burford, BP**, **Wild, LA**, **Schwarz, R**, **Chenoweth, EM**,
+**Sreenivasan, A**, **Elahi, R**, **Carey, N**, **Hoving, H**,
+**Straley, JM**, & **Denny, MW****. **2021**. *Rapid range expansion of
+a marine ectotherm reveals the demographic and ecological consequences
+of short-term variability in seawater temperature and dissolved oxygen*.
+<https://doi.org/10.1086/718575>
+
+****Evensen, NR**, **Fine, M**, **Perna, G**, **Voolstra, CR**, &
+**Barshis, DJ****. **2021**. *Remarkably high and consistent tolerance
+of a Red Sea coral to acute and chronic thermal stress exposures*.
+<https://doi.org/10.1002/lno.11715>
 
 ****Harried, BL****. **2021**. *Multiple dimensions of fish functional
 traits, trait relationships, and associations with community structure
@@ -872,21 +859,16 @@ demand in the California Horn Shark, Heterodontus francisci*.
 estimating maximum metabolic rate for fishes. *Ecology and Evolution*,
 11(15), 9987–10003. <https://doi.org/10.1002/ece3.7732>
 
-****Ros, M**, **Guerra-García, JM**, **Lignot, J-H**, &
-**Rivera-Ingraham, GA****. **2021**. Environmental stress responses in
-sympatric congeneric crustaceans: Explaining and predicting the
-context-dependencies of invader impacts. *Marine Pollution Bulletin*,
-170, 112621. <https://doi.org/10.1016/j.marpolbul.2021.112621>
+****Ros, M**, **Guerra-García, JM**, **Lignot, J**, & **Rivera-Ingraham,
+GA****. **2021**. *Environmental stress responses in sympatric
+congeneric crustaceans: Explaining and predicting the
+context-dependencies of invader impacts*.
+<https://doi.org/10.1016/j.marpolbul.2021.112621>
 
 ****Muller, C**, **Childs, A-R**, **James, NC**, & **Potts, WM****.
 **2020**. Effects of experimental ocean acidification on the larval
 morphology and metabolism of a temperate sparid, Chrysoblephus laticeps.
 *Oceans*, 2(1), 26–40. <https://doi.org/10.3390/oceans2010002>
-
-****Rodriguez, FA**, **Reyna, PB**, **Maggioni, T**, **Giménez, DR**, &
-**Torre, L****. **2020**. The role of temperature and oxygen
-availability on the distribution of*Corbicula largillierti*.
-*Invertebrate Biology*, 139(4). <https://doi.org/10.1111/ivb.12305>
 
 ****Spindel, NB**, **Lee, LC**, & **Okamoto, DK****. **2020**.
 *Metabolic depression in sea urchin barrens associated with food
@@ -902,11 +884,6 @@ Measuring maximum oxygen uptake with an incremental swimming test and by
 chasing rainbow trout to exhaustion inside a respirometry chamber yields
 the same results. *Journal of Fish Biology*, 97(1), 28–38.
 <https://doi.org/10.1111/jfb.14311>
-
-****Gomez Isaza, DF**, **Cramp, RL**, & **Franklin, CE****. **2020**.
-Thermal acclimation offsets the negative effects of nitrate on aerobic
-scope and performance. *Journal of Experimental Biology*.
-<https://doi.org/10.1242/jeb.224444>
 
 ****Závorka, L**, **Koeck, B**, **Armstrong, TA**, **Soğanci, M**,
 **Crespel, A**, & **Killen, SS****. **2020**. Reduced exploration
@@ -928,6 +905,10 @@ Library\]. <https://doi.org/10.14264/ea9709d>
 distribution and direct effects on major zooplankton* \[PhD thesis,
 University of Delaware\]. <https://doi.org/10.58088/DTH0-FE17>
 
+****Isaza, DFG**, **Cramp, RL**, & **Franklin, CE****. **2020**.
+*Thermal acclimation offsets the negative effects of nitrate on aerobic
+scope and performance*. <https://doi.org/10.1242/jeb.224444>
+
 ****Moreno‐Mateos, D**, **Lyle, JM**, **Semmens, JM**, **Morash, AJ**,
 **Stehfest, KM**, **McAllister, J**, **Bowen, BW**, & **Barrett, NS****.
 **2020**. *Vulnerability of the endangered Maugean Skate population to
@@ -939,6 +920,17 @@ Bio-ecological responses of cleaning mutualisms to ocean warming and
 acidification* \[PhD thesis, Portuguese National Funding Agency for
 Science, Research; Technology (RCAAP Project by FCT)\].
 <https://openalex.org/works/W3172701311>
+
+****Pillet, M**, **Castaldo, G**, **Rodgers, EM**, **Poleksić, V**,
+**Rašković, B**, **Bervoets, L**, **Blust, R**, & **Boeck, GD****.
+**2020**. *Physiological performance of common carp (Cyprinus carpio,
+L., 1758) exposed to a sublethal copper/zinc/cadmium mixture*.
+<https://doi.org/10.1016/j.cbpc.2020.108954>
+
+****Rodriguez, FA**, **Reyna, PB**, **Maggioni, T**, **Giménez, DR**, &
+**Torre, L****. **2020**. *The role of temperature and oxygen
+availability on the distribution of Corbicula largillierti*.
+<https://doi.org/10.1111/ivb.12305>
 
 ****Harvey, BP**, **Agostini, S**, **Kon, K**, **Wada, S**, &
 **Hall-Spencer, JM****. **2019**. Diatoms dominate and alter marine
