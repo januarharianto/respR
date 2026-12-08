@@ -1,8 +1,8 @@
 # respR Citations
 
-In the seven years since publication, `respR` has received [**177
+In the seven years since publication, `respR` has received [**176
 citations**](https://openalex.org/works/W2914382202) and been downloaded
-from CRAN [**23,393
+from CRAN [**23,404
 times**](https://cran.r-project.org/web/packages/respR/index.html).
 
 It’s great to see the package being used to conduct quality,
