@@ -2,7 +2,7 @@
 
 In the seven years since publication, `respR` has received [**177
 citations**](https://openalex.org/works/W2914382202) and been downloaded
-from CRAN [**23,427
+from CRAN [**23,436
 times**](https://cran.r-project.org/web/packages/respR/index.html).
 
 It’s great to see the package being used to conduct quality,
@@ -689,10 +689,11 @@ increase thermal bleaching tolerance of coral juveniles without a
 trade-off against growth. *Coral Reefs*, 42(6), 1227–1232.
 <https://doi.org/10.1007/s00338-023-02426-z>
 
-****Zhang, J-H**, **Long, R**, **Jing, Y-Y**, **Zhang, P**, **Xu, Y**,
-**Xiong, W**, **Zhu, Y-Q**, & **Luo, Y-P****. **2023**. Loss of
-behavioral stress response in blind cavefish reduces energy expenditure.
-*Zoological Research*, 44(4), 678–692.
+****Zhang, J-H**, **张江惠**, **Long, R**, **Jing, Y-Y**, **Zhang, P**,
+**Xu, Y**, **Xiong, W**, **Zhu, Y-Q**, **Luo, Y-P**, **龙汭**,
+**景阳阳**, **张盼**, **胥愿**, **熊惟**, **朱艳秋**, & **罗毅平****.
+**2023**. Loss of behavioral stress response in blind cavefish reduces
+energy expenditure. *Zoological Research*, 44(4), 678–692.
 <https://doi.org/10.24272/j.issn.2095-8137.2022.354>
 
 ****Kutti, T**, **Legrand, E**, **Husa, V**, **Olsen, S**, **Gjelsvik,
