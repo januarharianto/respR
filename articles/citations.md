@@ -1,8 +1,8 @@
 # respR Citations
 
-In the seven years since publication, `respR` has received [**178
+In the seven years since publication, `respR` has received [**179
 citations**](https://openalex.org/works/W2914382202) and been downloaded
-from CRAN [**23,507
+from CRAN [**23,521
 times**](https://cran.r-project.org/web/packages/respR/index.html).
 
 It’s great to see the package being used to conduct quality,
@@ -33,6 +33,11 @@ M****. **2026**. Toxic metals and perfluorobutane sulfonate acid (PFBS)
 suppress aerobic metabolic capacity and alter hypoxia sensitivity in the
 marine ostracod Stigmatocythere costa. *Marine Pollution Bulletin*, 233,
 120258. <https://doi.org/10.1016/j.marpolbul.2026.120258>
+
+****Lopez-Sepulcre, A**, **Gordon, S**, **Lafuente, E**, **Gjoni, V**,
+**Räsänen, K**, **Matthews, B**, & **Lürig, M****. **2026**. *Individual
+phenotypes link metabolism and stoichiometry to nutrient recycling in a
+freshwater isopod*. <https://doi.org/10.22541/authorea.15013823/v1>
 
 ****Hahn, A**, **Nascimento-Schulze, JC**, **Avgerinou, G**,
 **Schmittmann, L**, **Rethemeier, J**, **Rath, W**, & **Brennan, RS****.
