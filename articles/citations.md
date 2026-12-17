@@ -2,7 +2,7 @@
 
 In the seven years since publication, `respR` has received [**179
 citations**](https://openalex.org/works/W2914382202) and been downloaded
-from CRAN [**23,600
+from CRAN [**23,609
 times**](https://cran.r-project.org/web/packages/respR/index.html).
 
 It’s great to see the package being used to conduct quality,
@@ -39,6 +39,12 @@ marine ostracod Stigmatocythere costa. *Marine Pollution Bulletin*, 233,
 phenotypes link metabolism and stoichiometry to nutrient recycling in a
 freshwater isopod*. <https://doi.org/10.22541/authorea.15013823/v1>
 
+****Martin-Bideguren, G**, **Cabido, C**, **Kohl, K**, **Alberdi, A**, &
+**Aizpurua, O****. **2026**. Interspecific fecal microbiota
+transplantation reshapes the gut microbiome of lizards but yields
+inconclusive effects on thermal physiology. *mSystems*.
+<https://doi.org/10.1128/msystems.01277-26>
+
 ****Hahn, A**, **Nascimento-Schulze, JC**, **Avgerinou, G**,
 **Schmittmann, L**, **Rethemeier, J**, **Rath, W**, & **Brennan, RS****.
 **2026**. *Salinity adaptation in a copepod reveals contrasting genomic
@@ -68,11 +74,6 @@ populations and experimental designs. *Oecologia*, 208(11).
 **2026**. Exercise training induces muscle remodeling independent of
 estrogen-related receptor (ERR) expression in adult zebrafish. *Journal
 of Experimental Biology*, 229(19). <https://doi.org/10.1242/jeb.252349>
-
-****Martin-Bideguren, G**, **Cabido, C**, **Kohl, K**, **Alberdi, A**, &
-**Aizpurua, O****. **2026**. *Interspecific faecal microbiota
-transplantation tests microbial contributions to thermal physiology in
-lizards*. <https://doi.org/10.64898/2026.10.05.756751>
 
 ****Yasutake, Y**, **Schmidt, E**, & **Donelson, J****. **2026**.
 *Marine heatwaves and chronic warming induce differing impacts to
