@@ -1,8 +1,8 @@
 # respR Citations
 
-In the seven years since publication, `respR` has received [**179
+In the seven years since publication, `respR` has received [**180
 citations**](https://openalex.org/works/W2914382202) and been downloaded
-from CRAN [**23,609
+from CRAN [**23,627
 times**](https://cran.r-project.org/web/packages/respR/index.html).
 
 It’s great to see the package being used to conduct quality,
@@ -44,6 +44,13 @@ freshwater isopod*. <https://doi.org/10.22541/authorea.15013823/v1>
 transplantation reshapes the gut microbiome of lizards but yields
 inconclusive effects on thermal physiology. *mSystems*.
 <https://doi.org/10.1128/msystems.01277-26>
+
+****Norrie, CR**, **Busch, DS**, **Chang, NJ**, **Davis, J**, **Dockery,
+H**, **Jackson, K**, **Legros, EP**, **McElhany, P**, **Soren, M**, &
+**Padilla-Gamiño, JL****. **2026**. Genotype-by-environment effects on
+the performance of diploid and triploid Pacific oysters in commercial
+aquaculture. *Aquaculture*, 744826.
+<https://doi.org/10.1016/j.aquaculture.2026.744826>
 
 ****Hahn, A**, **Nascimento-Schulze, JC**, **Avgerinou, G**,
 **Schmittmann, L**, **Rethemeier, J**, **Rath, W**, & **Brennan, RS****.
