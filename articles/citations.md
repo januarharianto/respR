@@ -1,8 +1,8 @@
 # respR Citations
 
-In the seven years since publication, `respR` has received [**181
+In the seven years since publication, `respR` has received [**182
 citations**](https://openalex.org/works/W2914382202) and been downloaded
-from CRAN [**23,748
+from CRAN [**23,768
 times**](https://cran.r-project.org/web/packages/respR/index.html).
 
 It’s great to see the package being used to conduct quality,
@@ -218,8 +218,8 @@ faunas. *Proceedings of the National Academy of Sciences*, 123(28).
 <https://doi.org/10.1073/pnas.2533086123>
 
 ****McAndry, C****. **2026**. *Coping with climate change: the role of
-plasticity within and across generations* \[PhD thesis, PEARL
-(University of Plymouth)\]. <https://doi.org/10.24382/6g5x-xv22>
+plasticity within and across generations*.
+<https://doi.org/10.24382/6G5X-XV22>
 
 ****Nishizaki, Michael T**, **Wehrle, BA**, **Bryant, EE**, **Woodruff,
 E**, **Connor, KM**, & **Patterson, LB****. **2026**b. Fluctuating
